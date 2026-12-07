@@ -1,0 +1,47 @@
+.portfolio-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+  gap: 2rem;
+  align-items: center;
+  padding: 2.2rem 0 3rem;
+  border-bottom: 1px solid $border-color;
+}
+.portfolio-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; margin: .35rem 0 1rem; letter-spacing: -.04em; }
+.portfolio-hero p { max-width: 48rem; }
+.hero-lede { font-size: 1.2rem; line-height: 1.5; }
+.eyebrow, .project-kicker, .experience-meta, .credential-status { font-family: $sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; opacity: .75; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: 1.5rem 0; }
+.portfolio-button { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid $border-color; border-radius: 999px; padding: .65rem 1rem; font-weight: 700; text-decoration: none; }
+.portfolio-button--primary { background: $primary-color; border-color: $primary-color; color: #fff; }
+.hero-location { font-size: .9rem; opacity: .75; }
+.terminal-card { overflow: hidden; border: 1px solid rgba(125, 211, 170, .22); border-radius: 1rem; background: #101a1d; color: #e6f5ed; box-shadow: 0 1.2rem 3.5rem rgba(0,0,0,.16); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.terminal-card__top { display: flex; align-items: center; gap: .4rem; padding: .8rem 1rem; background: #172428; border-bottom: 1px solid rgba(255,255,255,.08); }
+.terminal-card__top span { width: .6rem; height: .6rem; background: #ff6b6b; border-radius: 50%; }
+.terminal-card__top span:nth-child(2) { background: #ffd166; }.terminal-card__top span:nth-child(3) { background: #4ecb8d; }
+.terminal-card__top code { margin-left: auto; color: #9eafa7; font-size: .78rem; }
+.terminal-card__body { padding: 1.25rem; font-size: .82rem; }
+.terminal-muted { color: #9eafa7; }.terminal-accent { color: #73e0aa; }
+.terminal-status { display: flex; justify-content: space-between; gap: .8rem; border-bottom: 1px solid rgba(255,255,255,.08); padding: .55rem 0; }
+.terminal-status b { color: #73e0aa; font-size: .72rem; }.terminal-success { margin: 1rem 0 0; color: #73e0aa; }
+.portfolio-section { padding: 3rem 0; border-bottom: 1px solid $border-color; scroll-margin-top: 5rem; }
+.portfolio-section h2, .portfolio-contact h2 { margin: .25rem 0 1rem; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; letter-spacing: -.025em; }
+.section-copy { max-width: 52rem; }.section-intro { max-width: 48rem; margin-bottom: 1.5rem; }
+.skill-list { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.5rem; }
+.skill-list span { border: 1px solid $border-color; border-radius: 999px; padding: .4rem .75rem; font-size: .86rem; }
+.experience-card { margin: 1.25rem 0; padding: 1.4rem 1.5rem; border: 1px solid $border-color; border-radius: .8rem; }
+.experience-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; }
+.experience-card h3, .project-card h3, .credential-card h3 { margin: .55rem 0; }
+.experience-card ul, .project-card ul { margin-bottom: 0; }
+.project-grid, .credential-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.project-card, .credential-card { padding: 1.35rem; border: 1px solid $border-color; border-radius: .8rem; }
+.project-card--featured { grid-column: 1 / -1; background: rgba(100, 160, 135, .06); }
+.project-kicker { font-size: .65rem; }
+.project-stack { margin: 1rem 0 0; font-size: .84rem; opacity: .72; }
+.project-flow { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin: 1.25rem 0; padding: .9rem; border-radius: .6rem; background: rgba(100, 160, 135, .09); font-size: .78rem; }
+.project-flow span { line-height: 1.5; }.project-flow i { opacity: .55; font-style: normal; }
+.project-links { display: flex; gap: 1rem; font-weight: 700; }
+.credential-status { font-size: .65rem; color: $primary-color; }
+.credential-card p:last-child { margin-bottom: 0; }
+.portfolio-contact { padding: 3rem 0; }
+@media (max-width: 800px) { .portfolio-hero { grid-template-columns: 1fr; }.project-grid, .credential-grid { grid-template-columns: 1fr; }.project-card--featured { grid-column: auto; } }
+@media (max-width: 480px) { .experience-card, .project-card, .credential-card { padding: 1rem; }.project-flow { align-items: flex-start; }.portfolio-hero { padding-top: 1rem; } }

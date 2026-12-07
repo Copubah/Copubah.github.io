@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Charles Opuba | Cloud Engineer"
+title                    : "Charles Opuba | Cloud & Production Support Engineer"
 title_separator          : "-"
 name                     : &name "Charles Opuba"
-description              : &description "AWS Community Builder specializing in cloud operations, Terraform, and infrastructure automation"
+description              : &description "Cloud and Production Support Engineer focused on AWS infrastructure, automation, observability, and reliability."
 url                      : https://copubah.github.io
 baseurl                  : ""
 repository               : "Copubah/Copubah.github.io"
@@ -25,18 +25,18 @@ author:
   avatar           : "profile.png"
   name             : "Charles Opuba"
   pronouns         : # example: "she/her"  
-  bio              : "AWS Community Builder | Cloud Operations | Terraform | Infrastructure as Code"
+  bio              : "Cloud & Production Support Engineer | AWS Community Builder | Infrastructure, automation, and reliability"
   location         : "Nairobi, Kenya"
-  employer         : "Turaco Insurance"
-  uri              : # URL
-  email            : "<EMAIL>" 
+  employer         :
+  uri              : "https://d7kla1ca2zt2q.cloudfront.net/"
+  email            : 
 
   # Repositories and software development
   github           : "Copubah"
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  linkedin         : "<LINKEDIN>"
+  linkedin         :
   twitter          : # Username for X / Twitter
 
 # Publication Category - The following the list of publication categories and their headings
